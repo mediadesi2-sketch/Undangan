@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Undangan Pernikahan - Y & X </title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Splash Screen -->
+    <div class="splash" id="splash">
+        <h1>Undangan Pernikahan</h1>
+        <p>Y & X</p>
+			<h2> Kepada Bapak/Ibu/i <h2>
+			<h3> Z <h3>
+        <button onclick="openInvitation()">Buka Undangan</button>
+    </div>
+
+    <!-- Konten Utama -->
+    <div class="container hidden" id="main-content">
+        <h2> Y & X </h2>
+        <p class="sub">Dengan segala kerendahan hati, kami mengundang Anda untuk menghadiri hari bahagia kami.</p>
+
+        <div class="details">
+            <p><strong>📅 Tanggal:</strong> ****, X ****** 202*</p>
+            <p><strong>🕘 Waktu:</strong> 10.00 WIB - selesai</p>
+            <p><strong>📍 Lokasi:</strong> Gedung ******</p>
+            <button onclick="openMap()">Lihat Lokasi</button>
+        </div>
+
+        <!-- (Opsional) Galeri -->
+        <div class="gallery">
+            <h3>Kenangan Kami</h3>
+            <img src="img/foto1.jpg" alt="Foto 1">
+            <img src="img/foto2.jpg" alt="Foto 2">
+            <!-- Tambahkan lebih banyak foto jika mau -->
+        </div>
+
+        <p class="closing">Merupakan kehormatan dan kebahagiaan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir dan memberikan doa restu.</p>
+    </div>
+
+    <!-- Audio -->
+    <audio id="bg-music" loop>
+        <source src="audio/backsound.mp3" type="audio/mpeg">
+        Your browser does not support the audio tag.
+    </audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
